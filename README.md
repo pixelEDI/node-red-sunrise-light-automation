@@ -2,6 +2,8 @@
 
 🎥 Video: https://youtu.be/6Q8OrVDyMkA
 
+verwendeter Node-RED Node: https://flows.nodered.org/node/node-red-node-suncalc
+
 ## Worum geht’s?
 
 In diesem Beispiel steuerst du deine Beleuchtung dynamisch basierend auf Sonnenaufgang und Sonnenuntergang.
